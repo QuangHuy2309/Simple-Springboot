@@ -23,7 +23,7 @@ spring:
 
 app:
   jwt:
-    secret: "OrderServiceSuperSecretKeyForJWT_MustBe256BitsOrMore_2024"
+    secret: ${JWT_SECRET:${random.uuid}${random.uuid}}
     expiration-ms: 300      # 5 minutes
 
   async:
